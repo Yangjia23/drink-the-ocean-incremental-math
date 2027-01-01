@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0.0",
+  "reference_game": "https://drinktheocean.io/",
+  "earth_ocean_total_liters": 1.335e+21,
+  "volume_milestones": [
+    {
+      "id": "olympic_pool",
+      "label": "Olympic Swimming Pool",
+      "liters": 2500000
+    },
+    {
+      "id": "loch_ness",
+      "label": "Loch Ness",
+      "liters": 7450000000000
+    },
+    {
+      "id": "dead_sea",
+      "label": "Dead Sea",
+      "liters": 114000000000000
+    },
+    {
+      "id": "lake_superior",
+      "label": "Lake Superior",
+      "liters": 12100000000000000
+    },
+    {
+      "id": "mediterranean_sea",
+      "label": "Mediterranean Sea",
+      "liters": 3750000000000000000
+    },
+    {
+      "id": "atlantic_ocean",
+      "label": "Atlantic Ocean",
+      "liters": 310400000000000000000
+    },
+    {
+      "id": "all_earth_oceans",
+      "label": "All Earth Oceans Combined",
+      "liters": 1.335e+21
+    }
+  ],
+  "upgrade_scaling_tiers": [
+    {
+      "tier": 1,
+      "name": "Paper Straw",
+      "base_cost": 15,
+      "growth_rate_r": 1.15,
+      "base_lps": 0.2
+    },
+    {
+      "tier": 2,
+      "name": "Garden Pump",
+      "base_cost": 120,
+      "growth_rate_r": 1.15,
+      "base_lps": 1.8
+    },
+    {
+      "tier": 3,
+      "name": "Harbor Siphon",
+      "base_cost": 1400,
+      "growth_rate_r": 1.155,
+      "base_lps": 16
+    },
+    {
+      "tier": 4,
+      "name": "Desalination Barge",
+      "base_cost": 18000,
+      "growth_rate_r": 1.16,
+      "base_lps": 145
+    },
+    {
+      "tier": 5,
+      "name": "Trench Vortex Rig",
+      "base_cost": 260000,
+      "growth_rate_r": 1.165,
+      "base_lps": 1350
+    },
+    {
+      "tier": 6,
+      "name": "Orbital Evaporator",
+      "base_cost": 4200000,
+      "growth_rate_r": 1.17,
+      "base_lps": 14000
+    }
+  ],
+  "formulas": {
+    "nth_unit_cost": "C(n) = ceil(C_0 * r^n)",
+    "bulk_k_cost": "C_bulk(n, k) = C_0 * r^n * (r^k - 1) / (r - 1)",
+    "payback_seconds": "T_payback(n) = C(n) / (delta_LPS * M_prestige)",
+    "background_tab_delta": "dt_clamped = min(now - lastTickMs, maxOfflineSeconds * 1000) / 1000"
+  }
+}
